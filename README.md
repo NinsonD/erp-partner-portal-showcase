@@ -36,17 +36,3 @@ The **TRN** is the lookup key. The **TIN** is a separate value carried by the su
 ![Illustrative portal dashboard with fictional records and sync outcomes](sync-dashboard.png)
 
 The walkthrough and screenshot use fictional records and illustrative screens. The repository contains the public case study and demo media.
-
-## How the showcase was built
-
-```mermaid
-flowchart TD
-    A["Lead defines the case study"] --> B["Architecture sub-agent reviews the portal"]
-    A --> C["Visuals sub-agent creates the fictional demo"]
-    A --> D["Publishing sub-agent checks GitHub access"]
-    B --> E["Lead reviews and publishes the showcase"]
-    C --> E
-    D --> E
-```
-
-The sub-agents contributed to the portfolio showcase. The portal-to-ERP data flow is a separate application workflow.
